@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="icon.png" width="160" alt="ChaynFrame app icon">
+  <img src="icon.svg" width="160" alt="ChaynFrame app icon">
 </p>
 
 # ChaynFrame - Your NFTs, Framed
